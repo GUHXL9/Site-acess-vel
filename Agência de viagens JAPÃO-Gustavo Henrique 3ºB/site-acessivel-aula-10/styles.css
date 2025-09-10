@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&display=swap');
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    /* Tema Dia (Padrão) */
+    --cor-fundo: #ebebeb;
+    --cor-texto: #3D405B;
+    --cor-primaria: #BC002D;
+    --cor-fundo-card: #ffffff;
+    --cor-fundo-secao: #FAF4F4;
+    --cor-fundo-formulario: #ffffff;
+
+    /* Cores de alto contraste e outras */
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #ffd700;
+}
+
+body.night-mode {
+    /* Tema Noite */
+    --cor-fundo: #1a1a2e;
+    --cor-texto: #e0e0e0;
+    --cor-primaria: #f92582;
+    --cor-fundo-card: #16213e;
+    --cor-fundo-secao: #0f3460;
+    --cor-fundo-formulario: #16213e;
+}
+
+/* Código para controlar o tamanho dos logos */
+.nav-img {
+    height: 180px; 
+    width: auto;
+    transition: height 0.4s ease; 
+}
+
+.logo-inicio {
+    width: 420px; 
+    height: auto; 
+}
+
+
+body {
+    font-size: 1rem;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.site-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--cor-fundo);
+    z-index: -2;
+    transition: background-color 0.3s;
+}
+
+header {
+    background-color: var(--cor-fundo-card);
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+footer {
+    position: relative;
+    overflow: hidden;
+    background-color: var(--texto-escuro);
+    color: #f1f1f1;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: var(--cor-primaria);
+    font-weight: 600;
+    transition: transform 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+/* ESTILOS PARA O CABEÇALHO FIXO (STICKY HEADER) */
+#main-header.sticky {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1020;
+    background-color: transparent; 
+    padding: 0; 
+    height: 80px; 
+    display: flex;
+    align-items: center; 
+}
+
+#main-header.sticky nav {
+    background-color: var(--cor-fundo-card);
+    border-radius: 50px; 
+    padding: 0.25rem 2rem;
+    margin: 0 auto; 
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    transition: background-color 0.3s, padding 0.4s ease;
+}
+
+#main-header.sticky .nav-img {
+    height: 45px; 
+}
+
+#main-header.sticky .nav {
+    margin: 0;
+}
+
+
+.inicio-fundo {
+    background-image: url('img/hero-background-japan.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 25rem; 
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--cor-primaria);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.botao-inicio:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--cor-primaria);
+}
+
+#destinos {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/sakura-branch-right.png') top right no-repeat,
+        url('img/sakura-branch-left.png') bottom left no-repeat;
+    background-size: 180px 180px;
+}
+
+#destinos .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--cor-primaria);
+}
+
+#galeria {
+    background-color: var(--cor-fundo-secao);
+}
+
+.fundo-galeria {
+    background: url('img/lantern-japan.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background-image: url('img/contact-background-japan.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: var(--cor-fundo-formulario);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: var(--cor-primaria);
+    border: none;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header,
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-link);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo)
+}
+
+.alto-contraste #destinos {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste .fundo-galeria {
+    background: none;
+}
+
+
+/* Efeito Flip Card */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 300px; 
+    perspective: 1000px; 
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+    border-radius: 1.5rem;
+}
+
+.flip-card.is-flipped .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden; 
+    backface-visibility: hidden;
+    border-radius: 1.5rem;
+    overflow: hidden;
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+.flip-card-back {
+    background-color: var(--cor-primaria);
+    color: white;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.flip-card-back h3 {
+    font-family: 'Noto Serif JP', serif;
+    margin-bottom: 15px;
+}
+
+/* Estilos para a Página de Pacotes */
+.package-card {
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--cor-fundo-card);
+}
+
+.package-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.2) !important;
+}
+
+.package-card .card-header {
+    background-color: var(--texto-escuro);
+    color: white;
+    font-family: 'Noto Serif JP', serif;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+
+.package-card .btn-primary {
+    background-color: var(--cor-primaria);
+    border-color: var(--cor-primaria);
+}
+
+.package-card .btn-outline-primary {
+    border-color: var(--cor-primaria);
+    color: var(--cor-primaria);
+}
+
+.package-card .btn-outline-primary:hover {
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.package-card .list-unstyled i {
+    color: var(--cor-primaria);
+}
+
+/* Efeito Lanternas Flutuantes */
+.lantern-container {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; 
+    pointer-events: none; 
+}
+
+.lantern {
+    position: absolute;
+    bottom: -100px;
+    background: radial-gradient(circle, #ffcc00, #ff9900, #ff6600);
+    border-radius: 50% 50% 40% 40% / 60% 60% 40% 40%;
+    box-shadow: 0 0 20px #ffcc00, 0 0 40px #ff9900;
+    animation: floatUp 15s linear infinite;
+}
+
+@keyframes floatUp {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-250px); opacity: 0; }
+}
+
+.lantern:nth-child(1) { left: 15%; width: 40px; height: 60px; animation-duration: 18s; animation-delay: 0s; }
+.lantern:nth-child(2) { left: 50%; width: 30px; height: 45px; animation-duration: 15s; animation-delay: 2s; }
+.lantern:nth-child(3) { left: 70%; width: 50px; height: 75px; animation-duration: 22s; animation-delay: 1s; }
+.lantern:nth-child(4) { left: 85%; width: 35px; height: 50px; animation-duration: 16s; animation-delay: 5s; }
+.lantern:nth-child(5) { left: 30%; width: 45px; height: 65px; animation-duration: 20s; animation-delay: 7s; }
+.lantern:nth-child(6) { left: 5%;  width: 30px; height: 45px; animation-duration: 14s; animation-delay: 9s; }
+.lantern:nth-child(7) { left: 60%; width: 40px; height: 60px; animation-duration: 19s; animation-delay: 4s; }
+.lantern:nth-child(8) { left: 40%; width: 38px; height: 55px; animation-duration: 17s; animation-delay: 11s; }
+.lantern:nth-child(9) { left: 95%; width: 32px; height: 48px; animation-duration: 21s; animation-delay: 6s; }
+
+/* Lanternas laterais flutuantes */
+body::before, body::after {
+    content: '';
+    position: fixed;
+    bottom: -100px; 
+    width: 50px;
+    height: 70px;
+    background: radial-gradient(circle, #ffcc00, #ff9900, #ff6600);
+    border-radius: 50% 50% 40% 40% / 60% 60% 40% 40%;
+    box-shadow: 0 0 15px #ffcc00, 0 0 30px #ff9900;
+    animation: floatUpSide 25s linear infinite;
+    z-index: -1;
+    pointer-events: none;
+}
+
+body::before {
+    left: 20px;
+    animation-delay: 0s;
+    animation-duration: 28s;
+}
+
+body::after {
+    right: 20px;
+    animation-delay: 5s;
+    animation-duration: 22s;
+}
+
+@keyframes floatUpSide {
+    0% { transform: translateY(0); opacity: 0.7; }
+    100% { transform: translateY(-120vh); opacity: 0; }
+}
+
+/* Tema Dia / Noite */
+#theme-toggle {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-color: var(--cor-primaria);
+    color: var(--cor-primaria);
+}
+
+body.night-mode #theme-toggle {
+    border-color: var(--cor-texto);
+    color: var(--cor-texto);
+}
+
+body.night-mode footer {
+    background-color: #0f3460;
+}
+
+body.night-mode .package-card .card-header {
+    background-color: #0f3460;
+}
+
+body.night-mode .form-control {
+    background-color: #1a1a2e;
+    color: var(--cor-texto);
+    border-color: #0f3460;
+}
